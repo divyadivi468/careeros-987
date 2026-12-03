@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "Personal AI career guidance platform helping students discover careers, build adaptive roadmaps, learn skills, build projects, and plan weekly progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
